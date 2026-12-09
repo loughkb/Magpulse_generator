@@ -1,0 +1,22 @@
+Resonance magnetic pulse generator V1 parts list
+
+A1: Arduino nano
+Q1: MTP3055V N-channel power MOSFET. (Note, any n-chan power MOSFET should work
+    as long as it can handle short ~6 Amp pulses) The duty cycle is so short
+    it barely gets warm so no heatsink is required.
+Q2, Q3: 2N2222A NPN switching transistor.
+D1 1N914
+PS1:  Dc to DC converter, I used: https://www.amazon.com/dp/B089JYBF25
+      Must be able to take 5V in and produce 25V output.
+RV1: 10K linear pot
+R1: 100K
+R2, R5, R7: 1K
+R3: 330 ohm
+R4: 2K
+R6: 33 ohm
+C1: 470uf >5V
+C2: 1000uf 35v
+C3, C4: 0.01uf disc ceramic
+C5 1uf
+L1: magnetic pulse coil, I used:https://www.amazon.com/dp/B07DFZXCBG
+
